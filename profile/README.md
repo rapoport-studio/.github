@@ -11,23 +11,35 @@ prose-style OpenSpec: every change ships as three short markdown files
 
 ## What we do
 
-### Build
+### Discovery
 
-New platforms from spec. Discovery week → OpenSpec triplet → Forge ships pull
-requests in your repo. Curated team, named owners on both sides.
+€5,000 fixed, 3–4 weeks, NDA-bound. We map your domain, design the AI layer,
+validate the plan, and deliver an OpenSpec triplet. No code in your repo.
+For founders and teams who want the studio's methodology applied to one
+specific problem before any platform-scale commitment.
 
-### Migrate
+[Book a discovery →](https://rapoport.studio/discovery)
 
-Already have a GitHub project? We map your codebase to OpenSpec, surface
-decisions you've already made, and hand you a documentation baseline you can
-keep with or without us.
+### Migration
+
+Already have a GitHub project? We map your codebase to OpenSpec, surface the
+decisions your team has already made implicitly, and hand you a documentation
+baseline you can keep with or without us. Read-only first; PRs only on request.
 
 [Talk to us about migration →](https://rapoport.studio/contact?segment=migration)
 
-### Audit
+### Platform
 
-Forge `audit` and `spec` outputs as drift reports — what your code actually
-does vs what your docs claim. Read-only; no PRs.
+New platforms from spec. Discovery week → OpenSpec triplet → Forge ships pull
+requests in your repo. Curated team, named owners on both sides. Engagements
+start at €50k; smaller scopes go through Modular — a partial build into an
+existing system, same operating model, different ceiling.
+
+[Start a platform engagement →](https://rapoport.studio/contact)
+· [Or a modular scope →](https://rapoport.studio/contact?segment=modular)
+
+The full service catalog — Discovery, Migration, Modular, Platform,
+Subscription — lives at [rapoport.studio/services](https://rapoport.studio/services).
 
 ## How to start
 
