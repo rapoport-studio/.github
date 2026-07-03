@@ -1,91 +1,56 @@
 # Rapoport Studio
 
-> Moldovan SRL building digital platforms with AI as the orchestration substrate.
+> Technology that serves people — not replaces them.
 
-We design platforms that read intent, plan the work, hold context, and act on
-behalf of users — not chatbots grafted onto existing apps. Engagements run on
-prose-style OpenSpec: every change ships as three short markdown files
-(`proposal.md` · `design.md` · `tasks.md`) reviewable in minutes.
+We help businesses grow by turning the tangle into a system they own — digital
+platforms and AI-powered products, built by a team assembled around your problem.
+We start with a diagnosis, not a price list, and with one small, verifiable step.
 
-**[Start a project →](https://rapoport.studio/contact)**
+**[Start a project →](https://rapoport.studio/contact)** · [rapoport.studio](https://rapoport.studio)
 
-## What we do
+---
 
-### Discovery
+### Out of the mess, a system
 
-€5,000 fixed, 3–4 weeks, NDA-bound. We map your domain, design the AI layer,
-validate the plan, and deliver an OpenSpec triplet. No code in your repo.
-For founders and teams who want the studio's methodology applied to one
-specific problem before any platform-scale commitment.
+Most teams don't need more software — they need the tangle turned into something
+clear and owned. We map the real problem, design the system, and put agents on the
+repetitive work so your people keep the decisions.
 
-[Book a discovery →](https://rapoport.studio/discovery)
+### You keep control
 
-### Migration
+We prepare the changes; only your team applies them. The specialists we bring in
+never touch your live systems. Every decision is written down in plain language you
+can read in minutes — and keep, with or without us.
 
-Already have a GitHub project? We map your codebase to OpenSpec, surface the
-decisions your team has already made implicitly, and hand you a documentation
-baseline you can keep with or without us. Read-only first; PRs only on request.
+### A team built around your problem
 
-[Talk to us about migration →](https://rapoport.studio/contact?segment=migration)
+Rapoport Studio assembles a hand-picked team for each engagement — designers, brand
+strategists, copywriters, engineers — around the specific shape of what you're
+building. The network is the offering.
+→ **[Meet the network](https://rapoport.studio/network)**
 
-### Platform
+### The work
 
-New platforms from spec. Discovery week → OpenSpec triplet → Forge ships pull
-requests in your repo. Curated team, named owners on both sides. Engagements
-start at €50k; smaller scopes go through Modular — a partial build into an
-existing system, same operating model, different ceiling.
+Selected engagements, and the teams behind them.
+→ **[See our work](https://rapoport.studio/work)**
 
-[Start a platform engagement →](https://rapoport.studio/contact)
-· [Or a modular scope →](https://rapoport.studio/contact?segment=modular)
+### Who's behind it
 
-The full service catalog — Discovery, Migration, Modular, Platform,
-Subscription — lives at [rapoport.studio/services](https://rapoport.studio/services).
+Founded by Pavel Rapoport. Human-first values, a bias for proof over promises, and a
+network of specialists who've shipped real products.
+→ Say hello on [Telegram](https://t.me/pavelrapoport)
 
-## How to start
+### See how we actually work
 
-1. **Read the engagement charter.** [`_methodology/rapoport-studio-engagement.md`](https://github.com/rapoport-studio/openspec/blob/main/_methodology/rapoport-studio-engagement.md)
-   — the contract shape every studio engagement assumes. Read it before signing.
-2. **Install Rapoport Studio Connect.** *(GitHub App — coming with RAP-84.)*
-   One-click install on your repo (full repo or `openspec/` only — your choice).
-3. **Sign in to [app.rapoport.studio](https://app.rapoport.studio)** and bind
-   your project. The studio's workspace then opens canvases against your repo
-   and authors specs that land as PRs your team reviews.
+We run our own platform the same way we'd run yours — every decision in the open.
+Browse the live methodology and what we're building right now:
+→ **[github.com/rapoport-studio/openspec](https://github.com/rapoport-studio/openspec)**
 
-## Methodology
+---
 
-The studio operates under a small, stable corpus of charters and conventions:
+**Start a project:** `hello@rapoport.studio`
+[rapoport.studio](https://rapoport.studio) ·
+[LinkedIn](https://www.linkedin.com/company/rapoport-studio) ·
+[Telegram](https://t.me/pavelrapoport)
 
-- **OpenSpec** — prose-style minimal: three files per change, reviewable in
-  minutes, no proprietary diagrams or PDF lock-in.
-- **Mirror** — your perception of the system in your own vocabulary, parallel
-  to OpenSpec; the engineers' spec and your stakeholder-facing render never
-  drift apart.
-- **Forge** — the studio's executor. Approved spec → pull request → your team
-  reviews and merges.
-
-The full corpus (engagement charter, specialist network spec, studio charter,
-roadmap) is published at [github.com/rapoport-studio/openspec](https://github.com/rapoport-studio/openspec).
-That repo is the public reference behind the trust pillar on
-[rapoport.studio](https://rapoport.studio): *"Spec is markdown in your repo.
-From day one. Every commit is yours."*
-
-## Self-serve
-
-Want to try the methodology yourself before bringing the studio in? Sign up
-at [app.rapoport.studio/community/signup](https://app.rapoport.studio/community/signup)
-for community-tier access — author OpenSpec drafts on community canvases under
-named senior review. Public review, not interviews.
-
-## Current focus
-
-[`ROADMAP.md`](https://github.com/rapoport-studio/openspec/blob/main/ROADMAP.md)
-in the public mirror lists what's in flight and what's next. Updated on every
-sync from the source repo.
-
-## Contact
-
-`hello@rapoport.studio` · [rapoport.studio](https://rapoport.studio) ·
-[Telegram](https://t.me/rapoportstudio)
-
-The studio operates under Moldovan SRL law. GDPR-aligned. Engagement charter
-includes jurisdiction note.
+_Rapoport Studio SRL — Chișinău, Moldova._
